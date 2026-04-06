@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Site</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header__inner">
+      <a class="logo" href="#">Marka</a>
+      <nav class="nav" aria-label="Ana menü">
+        <button type="button" class="nav__toggle" aria-expanded="false" aria-controls="nav-menu">Menü</button>
+        <ul id="nav-menu" class="nav__list">
+          <li><a href="#hakkimizda">Hakkımızda</a></li>
+          <li><a href="#hizmetler">Hizmetler</a></li>
+          <li><a href="#iletisim">İletişim</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero__content">
+        <h1 class="hero__title">Hoş geldiniz</h1>
+        <p class="hero__lead">Kısa tanıtım metni buraya gelecek. Önceki sitenizdeki metinleri bu alanlara taşıyabilirsiniz.</p>
+        <a class="btn btn--primary" href="#iletisim">İletişime geçin</a>
+      </div>
+    </section>
+
+    <section id="hakkimizda" class="section">
+      <div class="section__inner">
+        <h2>Hakkımızda</h2>
+        <p>Şirket veya proje hakkında paragraf. Görseller için <code>assets/</code> klasörüne dosya ekleyip burada <code>&lt;img&gt;</code> ile kullanabilirsiniz.</p>
+      </div>
+    </section>
+
+    <section id="hizmetler" class="section section--alt">
+      <div class="section__inner">
+        <h2>Hizmetler</h2>
+        <ul class="cards">
+          <li class="card">
+            <h3>Başlık 1</h3>
+            <p>Kısa açıklama.</p>
+          </li>
+          <li class="card">
+            <h3>Başlık 2</h3>
+            <p>Kısa açıklama.</p>
+          </li>
+          <li class="card">
+            <h3>Başlık 3</h3>
+            <p>Kısa açıklama.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="iletisim" class="section">
+      <div class="section__inner">
+        <h2>İletişim</h2>
+        <p>E-posta ve telefon bilgilerinizi buraya ekleyin.</p>
+        <address class="contact">
+          <a href="mailto:ornek@alanadi.com">ornek@alanadi.com</a>
+        </address>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <p>&copy; <span id="yil"></span> Tüm hakları saklıdır.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+
+# Ortam dosyaları (ileride kullanırsanız)
+.env
+.env.*
+!.env.example
